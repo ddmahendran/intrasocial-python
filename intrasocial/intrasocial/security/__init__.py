@@ -1,0 +1,43 @@
+from .crypto import (
+    decrypt_message_text,
+    decrypt_private_key_from_storage,
+    derive_shared_aes_key,
+    encrypt_message_text,
+    encrypt_private_key_for_storage,
+    generate_x25519_keypair,
+    hash_password,
+    issue_access_token,
+    key_fingerprint,
+    verify_access_token,
+    verify_password,
+)
+from .decorators import (
+    AuthenticationError,
+    AuthorizationError,
+    auth_session,
+    get_current_user,
+    require_login,
+    require_owner_or_admin,
+    require_role,
+)
+
+__all__ = [
+    "AuthenticationError",
+    "AuthorizationError",
+    "auth_session",
+    "decrypt_message_text",
+    "decrypt_private_key_from_storage",
+    "derive_shared_aes_key",
+    "encrypt_message_text",
+    "encrypt_private_key_for_storage",
+    "generate_x25519_keypair",
+    "get_current_user",
+    "hash_password",
+    "issue_access_token",
+    "key_fingerprint",
+    "require_login",
+    "require_owner_or_admin",
+    "require_role",
+    "verify_access_token",
+    "verify_password",
+]
